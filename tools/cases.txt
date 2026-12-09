@@ -1,0 +1,41 @@
+install
+install --mode
+install -m foo
+install -m global -t nope
+install --mode global --bogus
+install -m global extra
+auth login --lifetime abc
+auth login --method weird
+auth
+nope
+secret scan
+secret scan path
+secret scan path -r --exclude
+secret scan pathh
+secret ignore --last
+machine setup --agent foo
+machine setup --agnet cursor
+secret scan repo
+secret scan repo a b
+quota --jsn
+api-status extra
+-x
+secret scan ci --format xml
+install -mglobal -tpre-push -fa
+secret scan path -ry .
+secret scan path --format xml
+secret ignore abc --name x extra
+auth login --lifetime 0
+-c nope.yaml quota
+quota -h extra
+secret scan -x
+secret scan path --exclude
+install -m global -t
+machine
+ai
+--version
+auth login --method=token --method
+secret scan repo --json=1 .
+install -m global -z
+install -m global -fz
+secret scan pre-commit --bogus extra

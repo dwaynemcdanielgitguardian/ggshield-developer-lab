@@ -1,0 +1,1504 @@
+--help
+-h
+--bogus
+-Q
+extra1 extra2
+--
+-- -x
+--allow-self-signe
+--allow-self-signedx
+--allow-self-signed=v
+--check-for-update
+--check-for-updatesx
+--check-for-updates=v
+--log-fil
+--log-filex
+--log-file=v
+--config-pat
+--config-pathx
+--config-path=v
+-c
+-cval
+--instance
+--log-file
+-vZ
+ai
+ai --help
+ai -h
+ai --bogus
+ai -Q
+ai extra1 extra2
+ai --
+ai -- -x
+ai --no-check-for-update
+ai --no-check-for-updatesx
+ai --no-check-for-updates=v
+ai --verbos
+ai --verbosex
+ai --verbose=v
+ai --log-fil
+ai --log-filex
+ai --log-file=v
+ai --check-for-update
+ai --check-for-updatesx
+ai --check-for-updates=v
+ai --log-file
+ai -vZ
+ai discover
+ai discover --help
+ai discover -h
+ai discover --bogus
+ai discover -Q
+ai discover extra1 extra2
+ai discover --
+ai discover -- -x
+ai discover --insecur
+ai discover --insecurex
+ai discover --insecure=v
+ai discover --verbos
+ai discover --verbosex
+ai discover --verbose=v
+ai discover --jso
+ai discover --jsonx
+ai discover --json=v
+ai discover --check-for-update
+ai discover --check-for-updatesx
+ai discover --check-for-updates=v
+ai discover --log-file
+ai discover -vZ
+api-status
+api-status --help
+api-status -h
+api-status --bogus
+api-status -Q
+api-status extra1 extra2
+api-status --
+api-status -- -x
+api-status --forma
+api-status --formatx
+api-status --format=v
+api-status --jso
+api-status --jsonx
+api-status --json=v
+api-status --allow-self-signe
+api-status --allow-self-signedx
+api-status --allow-self-signed=v
+api-status --debu
+api-status --debugx
+api-status --debug=v
+api-status --format
+api-status --format NOPE
+api-status --format=text stray
+api-status --instance
+api-status --log-file
+api-status -vZ
+auth
+auth --help
+auth -h
+auth --bogus
+auth -Q
+auth extra1 extra2
+auth --
+auth -- -x
+auth --no-check-for-update
+auth --no-check-for-updatesx
+auth --no-check-for-updates=v
+auth --hel
+auth --helpx
+auth --help=v
+auth --check-for-update
+auth --check-for-updatesx
+auth --check-for-updates=v
+auth --log-fil
+auth --log-filex
+auth --log-file=v
+auth --log-file
+auth -vZ
+auth login
+auth login --help
+auth login -h
+auth login --bogus
+auth login -Q
+auth login extra1 extra2
+auth login --
+auth login -- -x
+auth login --check-for-update
+auth login --check-for-updatesx
+auth login --check-for-updates=v
+auth login --metho
+auth login --methodx
+auth login --method=v
+auth login --allow-self-signe
+auth login --allow-self-signedx
+auth login --allow-self-signed=v
+auth login --instanc
+auth login --instancex
+auth login --instance=v
+auth login --method
+auth login --method NOPE
+auth login --method=token stray
+auth login --instance
+auth login --scopes
+auth login --sso-url
+auth login --token-name
+auth login --lifetime
+auth login --lifetime abc
+auth login --lifetime -5
+auth login --lifetime 1_0
+auth login --log-file
+auth login -vZ
+auth logout
+auth logout --help
+auth logout -h
+auth logout --bogus
+auth logout -Q
+auth logout extra1 extra2
+auth logout --
+auth logout -- -x
+auth logout --al
+auth logout --allx
+auth logout --all=v
+auth logout --verbos
+auth logout --verbosex
+auth logout --verbose=v
+auth logout --debu
+auth logout --debugx
+auth logout --debug=v
+auth logout --instanc
+auth logout --instancex
+auth logout --instance=v
+auth logout --instance
+auth logout --log-file
+auth logout -vZ
+config
+config --help
+config -h
+config --bogus
+config -Q
+config extra1 extra2
+config --
+config -- -x
+config --verbos
+config --verbosex
+config --verbose=v
+config --check-for-update
+config --check-for-updatesx
+config --check-for-updates=v
+config --no-check-for-update
+config --no-check-for-updatesx
+config --no-check-for-updates=v
+config --hel
+config --helpx
+config --help=v
+config --log-file
+config -vZ
+config get
+config get --help
+config get -h
+config get --bogus
+config get -Q
+config get extra1 extra2
+config get --
+config get -- -x
+config get --hel
+config get --helpx
+config get --help=v
+config get --no-check-for-update
+config get --no-check-for-updatesx
+config get --no-check-for-updates=v
+config get --verbos
+config get --verbosex
+config get --verbose=v
+config get --insecur
+config get --insecurex
+config get --insecure=v
+config get --instance
+config get --log-file
+config get -vZ
+config list
+config list --help
+config list -h
+config list --bogus
+config list -Q
+config list extra1 extra2
+config list --
+config list -- -x
+config list --check-for-update
+config list --check-for-updatesx
+config list --check-for-updates=v
+config list --verbos
+config list --verbosex
+config list --verbose=v
+config list --forma
+config list --formatx
+config list --format=v
+config list --insecur
+config list --insecurex
+config list --insecure=v
+config list --format
+config list --format NOPE
+config list --format=text stray
+config list --log-file
+config list -vZ
+config migrate
+config migrate --help
+config migrate -h
+config migrate --bogus
+config migrate -Q
+config migrate extra1 extra2
+config migrate --
+config migrate -- -x
+config migrate --log-fil
+config migrate --log-filex
+config migrate --log-file=v
+config migrate --hel
+config migrate --helpx
+config migrate --help=v
+config migrate --debu
+config migrate --debugx
+config migrate --debug=v
+config migrate --no-check-for-update
+config migrate --no-check-for-updatesx
+config migrate --no-check-for-updates=v
+config migrate --log-file
+config migrate -vZ
+config set
+config set --help
+config set -h
+config set --bogus
+config set -Q
+config set extra1 extra2
+config set --
+config set -- -x
+config set --check-for-update
+config set --check-for-updatesx
+config set --check-for-updates=v
+config set --insecur
+config set --insecurex
+config set --insecure=v
+config set --no-check-for-update
+config set --no-check-for-updatesx
+config set --no-check-for-updates=v
+config set --instanc
+config set --instancex
+config set --instance=v
+config set --instance
+config set --log-file
+config set -vZ
+config unset
+config unset --help
+config unset -h
+config unset --bogus
+config unset -Q
+config unset extra1 extra2
+config unset --
+config unset -- -x
+config unset --verbos
+config unset --verbosex
+config unset --verbose=v
+config unset --al
+config unset --allx
+config unset --all=v
+config unset --instanc
+config unset --instancex
+config unset --instance=v
+config unset --insecur
+config unset --insecurex
+config unset --insecure=v
+config unset --instance
+config unset --log-file
+config unset -vZ
+hmsl
+hmsl --help
+hmsl -h
+hmsl --bogus
+hmsl -Q
+hmsl extra1 extra2
+hmsl --
+hmsl -- -x
+hmsl --allow-self-signe
+hmsl --allow-self-signedx
+hmsl --allow-self-signed=v
+hmsl --hel
+hmsl --helpx
+hmsl --help=v
+hmsl --debu
+hmsl --debugx
+hmsl --debug=v
+hmsl --log-fil
+hmsl --log-filex
+hmsl --log-file=v
+hmsl --log-file
+hmsl -vZ
+hmsl api-status
+hmsl api-status --help
+hmsl api-status -h
+hmsl api-status --bogus
+hmsl api-status -Q
+hmsl api-status extra1 extra2
+hmsl api-status --
+hmsl api-status -- -x
+hmsl api-status --verbos
+hmsl api-status --verbosex
+hmsl api-status --verbose=v
+hmsl api-status --hel
+hmsl api-status --helpx
+hmsl api-status --help=v
+hmsl api-status --insecur
+hmsl api-status --insecurex
+hmsl api-status --insecure=v
+hmsl api-status --allow-self-signe
+hmsl api-status --allow-self-signedx
+hmsl api-status --allow-self-signed=v
+hmsl api-status --log-file
+hmsl api-status -vZ
+hmsl check
+hmsl check --help
+hmsl check -h
+hmsl check --bogus
+hmsl check -Q
+hmsl check extra1 extra2
+hmsl check --
+hmsl check -- -x
+hmsl check --full-hashe
+hmsl check --full-hashesx
+hmsl check --full-hashes=v
+hmsl check --forma
+hmsl check --formatx
+hmsl check --format=v
+hmsl check --debu
+hmsl check --debugx
+hmsl check --debug=v
+hmsl check --log-fil
+hmsl check --log-filex
+hmsl check --log-file=v
+hmsl check --log-file
+hmsl check --format
+hmsl check --format NOPE
+hmsl check --format=text stray
+hmsl check --naming-strategy
+hmsl check --naming-strategy NOPE
+hmsl check --naming-strategy=censored stray
+hmsl check -nval
+hmsl check --type
+hmsl check --type NOPE
+hmsl check --type=file stray
+hmsl check -tval
+hmsl check -vf
+hmsl check -vZ
+hmsl check-secret-manager
+hmsl check-secret-manager --help
+hmsl check-secret-manager -h
+hmsl check-secret-manager --bogus
+hmsl check-secret-manager -Q
+hmsl check-secret-manager extra1 extra2
+hmsl check-secret-manager --
+hmsl check-secret-manager -- -x
+hmsl check-secret-manager --allow-self-signe
+hmsl check-secret-manager --allow-self-signedx
+hmsl check-secret-manager --allow-self-signed=v
+hmsl check-secret-manager --verbos
+hmsl check-secret-manager --verbosex
+hmsl check-secret-manager --verbose=v
+hmsl check-secret-manager --no-check-for-update
+hmsl check-secret-manager --no-check-for-updatesx
+hmsl check-secret-manager --no-check-for-updates=v
+hmsl check-secret-manager --debu
+hmsl check-secret-manager --debugx
+hmsl check-secret-manager --debug=v
+hmsl check-secret-manager --log-file
+hmsl check-secret-manager -vZ
+hmsl check-secret-manager hashicorp-vault
+hmsl check-secret-manager hashicorp-vault --help
+hmsl check-secret-manager hashicorp-vault -h
+hmsl check-secret-manager hashicorp-vault --bogus
+hmsl check-secret-manager hashicorp-vault -Q
+hmsl check-secret-manager hashicorp-vault extra1 extra2
+hmsl check-secret-manager hashicorp-vault --
+hmsl check-secret-manager hashicorp-vault -- -x
+hmsl check-secret-manager hashicorp-vault --ur
+hmsl check-secret-manager hashicorp-vault --urlx
+hmsl check-secret-manager hashicorp-vault --url=v
+hmsl check-secret-manager hashicorp-vault --verbos
+hmsl check-secret-manager hashicorp-vault --verbosex
+hmsl check-secret-manager hashicorp-vault --verbose=v
+hmsl check-secret-manager hashicorp-vault --no-check-for-update
+hmsl check-secret-manager hashicorp-vault --no-check-for-updatesx
+hmsl check-secret-manager hashicorp-vault --no-check-for-updates=v
+hmsl check-secret-manager hashicorp-vault --debu
+hmsl check-secret-manager hashicorp-vault --debugx
+hmsl check-secret-manager hashicorp-vault --debug=v
+hmsl check-secret-manager hashicorp-vault --url
+hmsl check-secret-manager hashicorp-vault --log-file
+hmsl check-secret-manager hashicorp-vault --format
+hmsl check-secret-manager hashicorp-vault --format NOPE
+hmsl check-secret-manager hashicorp-vault --format=text stray
+hmsl check-secret-manager hashicorp-vault --naming-strategy
+hmsl check-secret-manager hashicorp-vault --naming-strategy NOPE
+hmsl check-secret-manager hashicorp-vault --naming-strategy=censored stray
+hmsl check-secret-manager hashicorp-vault -nval
+hmsl check-secret-manager hashicorp-vault -rv
+hmsl check-secret-manager hashicorp-vault -vZ
+hmsl decrypt
+hmsl decrypt --help
+hmsl decrypt -h
+hmsl decrypt --bogus
+hmsl decrypt -Q
+hmsl decrypt extra1 extra2
+hmsl decrypt --
+hmsl decrypt -- -x
+hmsl decrypt --mappin
+hmsl decrypt --mappingx
+hmsl decrypt --mapping=v
+hmsl decrypt --debu
+hmsl decrypt --debugx
+hmsl decrypt --debug=v
+hmsl decrypt --hel
+hmsl decrypt --helpx
+hmsl decrypt --help=v
+hmsl decrypt --log-fil
+hmsl decrypt --log-filex
+hmsl decrypt --log-file=v
+hmsl decrypt --log-file
+hmsl decrypt --mapping
+hmsl decrypt -mval
+hmsl decrypt --format
+hmsl decrypt --format NOPE
+hmsl decrypt --format=text stray
+hmsl decrypt -vZ
+hmsl fingerprint
+hmsl fingerprint --help
+hmsl fingerprint -h
+hmsl fingerprint --bogus
+hmsl fingerprint -Q
+hmsl fingerprint extra1 extra2
+hmsl fingerprint --
+hmsl fingerprint -- -x
+hmsl fingerprint --naming-strateg
+hmsl fingerprint --naming-strategyx
+hmsl fingerprint --naming-strategy=v
+hmsl fingerprint --no-check-for-update
+hmsl fingerprint --no-check-for-updatesx
+hmsl fingerprint --no-check-for-updates=v
+hmsl fingerprint --typ
+hmsl fingerprint --typex
+hmsl fingerprint --type=v
+hmsl fingerprint --full-hashe
+hmsl fingerprint --full-hashesx
+hmsl fingerprint --full-hashes=v
+hmsl fingerprint --log-file
+hmsl fingerprint --prefix
+hmsl fingerprint -pval
+hmsl fingerprint --naming-strategy
+hmsl fingerprint --naming-strategy NOPE
+hmsl fingerprint --naming-strategy=censored stray
+hmsl fingerprint -nval
+hmsl fingerprint --type
+hmsl fingerprint --type NOPE
+hmsl fingerprint --type=file stray
+hmsl fingerprint -tval
+hmsl fingerprint -vf
+hmsl fingerprint -vZ
+hmsl query
+hmsl query --help
+hmsl query -h
+hmsl query --bogus
+hmsl query -Q
+hmsl query extra1 extra2
+hmsl query --
+hmsl query -- -x
+hmsl query --verbos
+hmsl query --verbosex
+hmsl query --verbose=v
+hmsl query --no-check-for-update
+hmsl query --no-check-for-updatesx
+hmsl query --no-check-for-updates=v
+hmsl query --insecur
+hmsl query --insecurex
+hmsl query --insecure=v
+hmsl query --hel
+hmsl query --helpx
+hmsl query --help=v
+hmsl query --log-file
+hmsl query -vZ
+hmsl quota
+hmsl quota --help
+hmsl quota -h
+hmsl quota --bogus
+hmsl quota -Q
+hmsl quota extra1 extra2
+hmsl quota --
+hmsl quota -- -x
+hmsl quota --hel
+hmsl quota --helpx
+hmsl quota --help=v
+hmsl quota --allow-self-signe
+hmsl quota --allow-self-signedx
+hmsl quota --allow-self-signed=v
+hmsl quota --check-for-update
+hmsl quota --check-for-updatesx
+hmsl quota --check-for-updates=v
+hmsl quota --debu
+hmsl quota --debugx
+hmsl quota --debug=v
+hmsl quota --log-file
+hmsl quota -vZ
+honeytoken
+honeytoken --help
+honeytoken -h
+honeytoken --bogus
+honeytoken -Q
+honeytoken extra1 extra2
+honeytoken --
+honeytoken -- -x
+honeytoken --debu
+honeytoken --debugx
+honeytoken --debug=v
+honeytoken --insecur
+honeytoken --insecurex
+honeytoken --insecure=v
+honeytoken --hel
+honeytoken --helpx
+honeytoken --help=v
+honeytoken --verbos
+honeytoken --verbosex
+honeytoken --verbose=v
+honeytoken --log-file
+honeytoken -vZ
+honeytoken create
+honeytoken create --help
+honeytoken create -h
+honeytoken create --bogus
+honeytoken create -Q
+honeytoken create extra1 extra2
+honeytoken create --
+honeytoken create -- -x
+honeytoken create --debu
+honeytoken create --debugx
+honeytoken create --debug=v
+honeytoken create --allow-self-signe
+honeytoken create --allow-self-signedx
+honeytoken create --allow-self-signed=v
+honeytoken create --hel
+honeytoken create --helpx
+honeytoken create --help=v
+honeytoken create --verbos
+honeytoken create --verbosex
+honeytoken create --verbose=v
+honeytoken create --name
+honeytoken create --type
+honeytoken create --type NOPE
+honeytoken create --type=AWS stray
+honeytoken create --description
+honeytoken create -o
+honeytoken create -oval
+honeytoken create --log-file
+honeytoken create -vZ
+honeytoken create-with-context
+honeytoken create-with-context --help
+honeytoken create-with-context -h
+honeytoken create-with-context --bogus
+honeytoken create-with-context -Q
+honeytoken create-with-context extra1 extra2
+honeytoken create-with-context --
+honeytoken create-with-context -- -x
+honeytoken create-with-context --typ
+honeytoken create-with-context --typex
+honeytoken create-with-context --type=v
+honeytoken create-with-context --hel
+honeytoken create-with-context --helpx
+honeytoken create-with-context --help=v
+honeytoken create-with-context --outpu
+honeytoken create-with-context --outputx
+honeytoken create-with-context --output=v
+honeytoken create-with-context --insecur
+honeytoken create-with-context --insecurex
+honeytoken create-with-context --insecure=v
+honeytoken create-with-context --name
+honeytoken create-with-context --type
+honeytoken create-with-context --type NOPE
+honeytoken create-with-context --type=AWS stray
+honeytoken create-with-context --description
+honeytoken create-with-context --language
+honeytoken create-with-context -o
+honeytoken create-with-context -oval
+honeytoken create-with-context --log-file
+honeytoken create-with-context -vZ
+honeytoken plant
+honeytoken plant --help
+honeytoken plant -h
+honeytoken plant --bogus
+honeytoken plant -Q
+honeytoken plant extra1 extra2
+honeytoken plant --
+honeytoken plant -- -x
+honeytoken plant --filenam
+honeytoken plant --filenamex
+honeytoken plant --filename=v
+honeytoken plant --metho
+honeytoken plant --methodx
+honeytoken plant --method=v
+honeytoken plant --insecur
+honeytoken plant --insecurex
+honeytoken plant --insecure=v
+honeytoken plant --debu
+honeytoken plant --debugx
+honeytoken plant --debug=v
+honeytoken plant --type
+honeytoken plant --type NOPE
+honeytoken plant --type=aws stray
+honeytoken plant --method
+honeytoken plant --method NOPE
+honeytoken plant --method=aws_credentials stray
+honeytoken plant --filename
+honeytoken plant --profile-name
+honeytoken plant --user
+honeytoken plant --user-dir
+honeytoken plant --log-file
+honeytoken plant -vZ
+install
+install --help
+install -h
+install --bogus
+install -Q
+install extra1 extra2
+install --
+install -- -x
+install --check-for-update
+install --check-for-updatesx
+install --check-for-updates=v
+install --verbos
+install --verbosex
+install --verbose=v
+install --debu
+install --debugx
+install --debug=v
+install --allow-self-signe
+install --allow-self-signedx
+install --allow-self-signed=v
+install --mode
+install --mode NOPE
+install --mode=local stray
+install -mval
+install --hook-type
+install --hook-type NOPE
+install --hook-type=pre-commit stray
+install -tval
+install --log-file
+install -fa
+install -vZ
+machine
+machine --help
+machine -h
+machine --bogus
+machine -Q
+machine extra1 extra2
+machine --
+machine -- -x
+machine --log-fil
+machine --log-filex
+machine --log-file=v
+machine --debu
+machine --debugx
+machine --debug=v
+machine --allow-self-signe
+machine --allow-self-signedx
+machine --allow-self-signed=v
+machine --insecur
+machine --insecurex
+machine --insecure=v
+machine --log-file
+machine -vZ
+machine doctor
+machine doctor --help
+machine doctor -h
+machine doctor --bogus
+machine doctor -Q
+machine doctor extra1 extra2
+machine doctor --
+machine doctor -- -x
+machine doctor --check-for-update
+machine doctor --check-for-updatesx
+machine doctor --check-for-updates=v
+machine doctor --allow-self-signe
+machine doctor --allow-self-signedx
+machine doctor --allow-self-signed=v
+machine doctor --insecur
+machine doctor --insecurex
+machine doctor --insecure=v
+machine doctor --no-check-for-update
+machine doctor --no-check-for-updatesx
+machine doctor --no-check-for-updates=v
+machine doctor --log-file
+machine doctor -vZ
+machine setup
+machine setup --help
+machine setup -h
+machine setup --bogus
+machine setup -Q
+machine setup extra1 extra2
+machine setup --
+machine setup -- -x
+machine setup --insecur
+machine setup --insecurex
+machine setup --insecure=v
+machine setup --no-git-hook
+machine setup --no-git-hooksx
+machine setup --no-git-hooks=v
+machine setup --check-for-update
+machine setup --check-for-updatesx
+machine setup --check-for-updates=v
+machine setup --no-ai-hook
+machine setup --no-ai-hooksx
+machine setup --no-ai-hooks=v
+machine setup --agent
+machine setup --agent NOPE
+machine setup --agent=claude-code stray
+machine setup --exclude-agent
+machine setup --exclude-agent NOPE
+machine setup --exclude-agent=claude-code stray
+machine setup --log-file
+machine setup -vZ
+plugin
+plugin --help
+plugin -h
+plugin --bogus
+plugin -Q
+plugin extra1 extra2
+plugin --
+plugin -- -x
+plugin --allow-self-signe
+plugin --allow-self-signedx
+plugin --allow-self-signed=v
+plugin --verbos
+plugin --verbosex
+plugin --verbose=v
+plugin --insecur
+plugin --insecurex
+plugin --insecure=v
+plugin --no-check-for-update
+plugin --no-check-for-updatesx
+plugin --no-check-for-updates=v
+plugin --log-file
+plugin -vZ
+plugin disable
+plugin disable --help
+plugin disable -h
+plugin disable --bogus
+plugin disable -Q
+plugin disable extra1 extra2
+plugin disable --
+plugin disable -- -x
+plugin disable --allow-self-signe
+plugin disable --allow-self-signedx
+plugin disable --allow-self-signed=v
+plugin disable --hel
+plugin disable --helpx
+plugin disable --help=v
+plugin disable --verbos
+plugin disable --verbosex
+plugin disable --verbose=v
+plugin disable --debu
+plugin disable --debugx
+plugin disable --debug=v
+plugin disable --log-file
+plugin disable -vZ
+plugin enable
+plugin enable --help
+plugin enable -h
+plugin enable --bogus
+plugin enable -Q
+plugin enable extra1 extra2
+plugin enable --
+plugin enable -- -x
+plugin enable --no-check-for-update
+plugin enable --no-check-for-updatesx
+plugin enable --no-check-for-updates=v
+plugin enable --hel
+plugin enable --helpx
+plugin enable --help=v
+plugin enable --allow-self-signe
+plugin enable --allow-self-signedx
+plugin enable --allow-self-signed=v
+plugin enable --debu
+plugin enable --debugx
+plugin enable --debug=v
+plugin enable --log-file
+plugin enable -vZ
+plugin install
+plugin install --help
+plugin install -h
+plugin install --bogus
+plugin install -Q
+plugin install extra1 extra2
+plugin install --
+plugin install -- -x
+plugin install --debu
+plugin install --debugx
+plugin install --debug=v
+plugin install --no-check-for-update
+plugin install --no-check-for-updatesx
+plugin install --no-check-for-updates=v
+plugin install --allow-unsigne
+plugin install --allow-unsignedx
+plugin install --allow-unsigned=v
+plugin install --allow-self-signe
+plugin install --allow-self-signedx
+plugin install --allow-self-signed=v
+plugin install --version
+plugin install --sha256
+plugin install --log-file
+plugin install -vZ
+plugin list
+plugin list --help
+plugin list -h
+plugin list --bogus
+plugin list -Q
+plugin list extra1 extra2
+plugin list --
+plugin list -- -x
+plugin list --log-fil
+plugin list --log-filex
+plugin list --log-file=v
+plugin list --debu
+plugin list --debugx
+plugin list --debug=v
+plugin list --allow-self-signe
+plugin list --allow-self-signedx
+plugin list --allow-self-signed=v
+plugin list --insecur
+plugin list --insecurex
+plugin list --insecure=v
+plugin list --log-file
+plugin list -vZ
+plugin status
+plugin status --help
+plugin status -h
+plugin status --bogus
+plugin status -Q
+plugin status extra1 extra2
+plugin status --
+plugin status -- -x
+plugin status --verbos
+plugin status --verbosex
+plugin status --verbose=v
+plugin status --no-check-for-update
+plugin status --no-check-for-updatesx
+plugin status --no-check-for-updates=v
+plugin status --hel
+plugin status --helpx
+plugin status --help=v
+plugin status --check-for-update
+plugin status --check-for-updatesx
+plugin status --check-for-updates=v
+plugin status --log-file
+plugin status -vZ
+plugin uninstall
+plugin uninstall --help
+plugin uninstall -h
+plugin uninstall --bogus
+plugin uninstall -Q
+plugin uninstall extra1 extra2
+plugin uninstall --
+plugin uninstall -- -x
+plugin uninstall --no-check-for-update
+plugin uninstall --no-check-for-updatesx
+plugin uninstall --no-check-for-updates=v
+plugin uninstall --hel
+plugin uninstall --helpx
+plugin uninstall --help=v
+plugin uninstall --check-for-update
+plugin uninstall --check-for-updatesx
+plugin uninstall --check-for-updates=v
+plugin uninstall --log-fil
+plugin uninstall --log-filex
+plugin uninstall --log-file=v
+plugin uninstall --log-file
+plugin uninstall -yv
+plugin uninstall -vZ
+plugin update
+plugin update --help
+plugin update -h
+plugin update --bogus
+plugin update -Q
+plugin update extra1 extra2
+plugin update --
+plugin update -- -x
+plugin update --check-for-update
+plugin update --check-for-updatesx
+plugin update --check-for-updates=v
+plugin update --al
+plugin update --allx
+plugin update --all=v
+plugin update --log-fil
+plugin update --log-filex
+plugin update --log-file=v
+plugin update --allow-unsigne
+plugin update --allow-unsignedx
+plugin update --allow-unsigned=v
+plugin update --log-file
+plugin update -vZ
+quota
+quota --help
+quota -h
+quota --bogus
+quota -Q
+quota extra1 extra2
+quota --
+quota -- -x
+quota --no-check-for-update
+quota --no-check-for-updatesx
+quota --no-check-for-updates=v
+quota --hel
+quota --helpx
+quota --help=v
+quota --forma
+quota --formatx
+quota --format=v
+quota --instanc
+quota --instancex
+quota --instance=v
+quota --format
+quota --format NOPE
+quota --format=text stray
+quota --instance
+quota --log-file
+quota -vZ
+secret
+secret --help
+secret -h
+secret --bogus
+secret -Q
+secret extra1 extra2
+secret --
+secret -- -x
+secret --verbos
+secret --verbosex
+secret --verbose=v
+secret --log-fil
+secret --log-filex
+secret --log-file=v
+secret --insecur
+secret --insecurex
+secret --insecure=v
+secret --hel
+secret --helpx
+secret --help=v
+secret --log-file
+secret -vZ
+secret ignore
+secret ignore --help
+secret ignore -h
+secret ignore --bogus
+secret ignore -Q
+secret ignore extra1 extra2
+secret ignore --
+secret ignore -- -x
+secret ignore --hel
+secret ignore --helpx
+secret ignore --help=v
+secret ignore --allow-self-signe
+secret ignore --allow-self-signedx
+secret ignore --allow-self-signed=v
+secret ignore --check-for-update
+secret ignore --check-for-updatesx
+secret ignore --check-for-updates=v
+secret ignore --verbos
+secret ignore --verbosex
+secret ignore --verbose=v
+secret ignore --name
+secret ignore --log-file
+secret ignore -vZ
+secret scan
+secret scan --help
+secret scan -h
+secret scan --bogus
+secret scan -Q
+secret scan extra1 extra2
+secret scan --
+secret scan -- -x
+secret scan --no-check-for-update
+secret scan --no-check-for-updatesx
+secret scan --no-check-for-updates=v
+secret scan --log-fil
+secret scan --log-filex
+secret scan --log-file=v
+secret scan --debu
+secret scan --debugx
+secret scan --debug=v
+secret scan --verbos
+secret scan --verbosex
+secret scan --verbose=v
+secret scan --source-uuid
+secret scan --instance
+secret scan --banlist-detector
+secret scan -bval
+secret scan --exclude
+secret scan --output
+secret scan -oval
+secret scan --format
+secret scan --format NOPE
+secret scan --format=text stray
+secret scan --log-file
+secret scan -vZ
+secret scan ai-hook
+secret scan ai-hook --help
+secret scan ai-hook -h
+secret scan ai-hook --bogus
+secret scan ai-hook -Q
+secret scan ai-hook extra1 extra2
+secret scan ai-hook --
+secret scan ai-hook -- -x
+secret scan ai-hook --filename-onl
+secret scan ai-hook --filename-onlyx
+secret scan ai-hook --filename-only=v
+secret scan ai-hook --no-check-for-update
+secret scan ai-hook --no-check-for-updatesx
+secret scan ai-hook --no-check-for-updates=v
+secret scan ai-hook --log-fil
+secret scan ai-hook --log-filex
+secret scan ai-hook --log-file=v
+secret scan ai-hook --jso
+secret scan ai-hook --jsonx
+secret scan ai-hook --json=v
+secret scan ai-hook --source-uuid
+secret scan ai-hook --instance
+secret scan ai-hook --banlist-detector
+secret scan ai-hook -bval
+secret scan ai-hook --exclude
+secret scan ai-hook --output
+secret scan ai-hook -oval
+secret scan ai-hook --format
+secret scan ai-hook --format NOPE
+secret scan ai-hook --format=text stray
+secret scan ai-hook --log-file
+secret scan ai-hook -vZ
+secret scan archive
+secret scan archive --help
+secret scan archive -h
+secret scan archive --bogus
+secret scan archive -Q
+secret scan archive extra1 extra2
+secret scan archive --
+secret scan archive -- -x
+secret scan archive --jso
+secret scan archive --jsonx
+secret scan archive --json=v
+secret scan archive --hel
+secret scan archive --helpx
+secret scan archive --help=v
+secret scan archive --verbos
+secret scan archive --verbosex
+secret scan archive --verbose=v
+secret scan archive --instanc
+secret scan archive --instancex
+secret scan archive --instance=v
+secret scan archive --source-uuid
+secret scan archive --instance
+secret scan archive --banlist-detector
+secret scan archive -bval
+secret scan archive --exclude
+secret scan archive --output
+secret scan archive -oval
+secret scan archive --format
+secret scan archive --format NOPE
+secret scan archive --format=text stray
+secret scan archive --log-file
+secret scan archive -vZ
+secret scan changes
+secret scan changes --help
+secret scan changes -h
+secret scan changes --bogus
+secret scan changes -Q
+secret scan changes extra1 extra2
+secret scan changes --
+secret scan changes -- -x
+secret scan changes --insecur
+secret scan changes --insecurex
+secret scan changes --insecure=v
+secret scan changes --jso
+secret scan changes --jsonx
+secret scan changes --json=v
+secret scan changes --filename-onl
+secret scan changes --filename-onlyx
+secret scan changes --filename-only=v
+secret scan changes --ignore-known-secret
+secret scan changes --ignore-known-secretsx
+secret scan changes --ignore-known-secrets=v
+secret scan changes --source-uuid
+secret scan changes --instance
+secret scan changes --banlist-detector
+secret scan changes -bval
+secret scan changes --exclude
+secret scan changes --output
+secret scan changes -oval
+secret scan changes --format
+secret scan changes --format NOPE
+secret scan changes --format=text stray
+secret scan changes --log-file
+secret scan changes -vZ
+secret scan ci
+secret scan ci --help
+secret scan ci -h
+secret scan ci --bogus
+secret scan ci -Q
+secret scan ci extra1 extra2
+secret scan ci --
+secret scan ci -- -x
+secret scan ci --all-secret
+secret scan ci --all-secretsx
+secret scan ci --all-secrets=v
+secret scan ci --ignore-known-secret
+secret scan ci --ignore-known-secretsx
+secret scan ci --ignore-known-secrets=v
+secret scan ci --no-check-for-update
+secret scan ci --no-check-for-updatesx
+secret scan ci --no-check-for-updates=v
+secret scan ci --banlist-detecto
+secret scan ci --banlist-detectorx
+secret scan ci --banlist-detector=v
+secret scan ci --source-uuid
+secret scan ci --instance
+secret scan ci --banlist-detector
+secret scan ci -bval
+secret scan ci --exclude
+secret scan ci --output
+secret scan ci -oval
+secret scan ci --format
+secret scan ci --format NOPE
+secret scan ci --format=text stray
+secret scan ci --log-file
+secret scan ci -vZ
+secret scan commit-range
+secret scan commit-range --help
+secret scan commit-range -h
+secret scan commit-range --bogus
+secret scan commit-range -Q
+secret scan commit-range extra1 extra2
+secret scan commit-range --
+secret scan commit-range -- -x
+secret scan commit-range --instanc
+secret scan commit-range --instancex
+secret scan commit-range --instance=v
+secret scan commit-range --outpu
+secret scan commit-range --outputx
+secret scan commit-range --output=v
+secret scan commit-range --filename-onl
+secret scan commit-range --filename-onlyx
+secret scan commit-range --filename-only=v
+secret scan commit-range --hel
+secret scan commit-range --helpx
+secret scan commit-range --help=v
+secret scan commit-range --source-uuid
+secret scan commit-range --instance
+secret scan commit-range --banlist-detector
+secret scan commit-range -bval
+secret scan commit-range --exclude
+secret scan commit-range --output
+secret scan commit-range -oval
+secret scan commit-range --format
+secret scan commit-range --format NOPE
+secret scan commit-range --format=text stray
+secret scan commit-range --log-file
+secret scan commit-range -vZ
+secret scan docker
+secret scan docker --help
+secret scan docker -h
+secret scan docker --bogus
+secret scan docker -Q
+secret scan docker extra1 extra2
+secret scan docker --
+secret scan docker -- -x
+secret scan docker --docker-timeou
+secret scan docker --docker-timeoutx
+secret scan docker --docker-timeout=v
+secret scan docker --log-fil
+secret scan docker --log-filex
+secret scan docker --log-file=v
+secret scan docker --instanc
+secret scan docker --instancex
+secret scan docker --instance=v
+secret scan docker --allow-self-signe
+secret scan docker --allow-self-signedx
+secret scan docker --allow-self-signed=v
+secret scan docker --docker-timeout
+secret scan docker --docker-timeout abc
+secret scan docker --docker-timeout -5
+secret scan docker --docker-timeout 1_0
+secret scan docker --source-uuid
+secret scan docker --instance
+secret scan docker --banlist-detector
+secret scan docker -bval
+secret scan docker --exclude
+secret scan docker --output
+secret scan docker -oval
+secret scan docker --format
+secret scan docker --format NOPE
+secret scan docker --format=text stray
+secret scan docker --log-file
+secret scan docker -vZ
+secret scan docker-archive
+secret scan docker-archive --help
+secret scan docker-archive -h
+secret scan docker-archive --bogus
+secret scan docker-archive -Q
+secret scan docker-archive extra1 extra2
+secret scan docker-archive --
+secret scan docker-archive -- -x
+secret scan docker-archive --instanc
+secret scan docker-archive --instancex
+secret scan docker-archive --instance=v
+secret scan docker-archive --forma
+secret scan docker-archive --formatx
+secret scan docker-archive --format=v
+secret scan docker-archive --source-uui
+secret scan docker-archive --source-uuidx
+secret scan docker-archive --source-uuid=v
+secret scan docker-archive --all-secret
+secret scan docker-archive --all-secretsx
+secret scan docker-archive --all-secrets=v
+secret scan docker-archive --source-uuid
+secret scan docker-archive --instance
+secret scan docker-archive --banlist-detector
+secret scan docker-archive -bval
+secret scan docker-archive --exclude
+secret scan docker-archive --output
+secret scan docker-archive -oval
+secret scan docker-archive --format
+secret scan docker-archive --format NOPE
+secret scan docker-archive --format=text stray
+secret scan docker-archive --log-file
+secret scan docker-archive -vZ
+secret scan docset
+secret scan docset --help
+secret scan docset -h
+secret scan docset --bogus
+secret scan docset -Q
+secret scan docset extra1 extra2
+secret scan docset --
+secret scan docset -- -x
+secret scan docset --ignore-known-secret
+secret scan docset --ignore-known-secretsx
+secret scan docset --ignore-known-secrets=v
+secret scan docset --verbos
+secret scan docset --verbosex
+secret scan docset --verbose=v
+secret scan docset --jso
+secret scan docset --jsonx
+secret scan docset --json=v
+secret scan docset --with-incident-detail
+secret scan docset --with-incident-detailsx
+secret scan docset --with-incident-details=v
+secret scan docset --source-uuid
+secret scan docset --instance
+secret scan docset --banlist-detector
+secret scan docset -bval
+secret scan docset --exclude
+secret scan docset --output
+secret scan docset -oval
+secret scan docset --format
+secret scan docset --format NOPE
+secret scan docset --format=text stray
+secret scan docset --log-file
+secret scan docset -vZ
+secret scan path
+secret scan path --help
+secret scan path -h
+secret scan path --bogus
+secret scan path -Q
+secret scan path extra1 extra2
+secret scan path --
+secret scan path -- -x
+secret scan path --log-fil
+secret scan path --log-filex
+secret scan path --log-file=v
+secret scan path --banlist-detecto
+secret scan path --banlist-detectorx
+secret scan path --banlist-detector=v
+secret scan path --exit-zer
+secret scan path --exit-zerox
+secret scan path --exit-zero=v
+secret scan path --allow-self-signe
+secret scan path --allow-self-signedx
+secret scan path --allow-self-signed=v
+secret scan path --source-uuid
+secret scan path --instance
+secret scan path --banlist-detector
+secret scan path -bval
+secret scan path --exclude
+secret scan path --output
+secret scan path -oval
+secret scan path --format
+secret scan path --format NOPE
+secret scan path --format=text stray
+secret scan path --log-file
+secret scan path -ry
+secret scan path -vZ
+secret scan pre-commit
+secret scan pre-commit --help
+secret scan pre-commit -h
+secret scan pre-commit --bogus
+secret scan pre-commit -Q
+secret scan pre-commit extra1 extra2
+secret scan pre-commit --
+secret scan pre-commit -- -x
+secret scan pre-commit --outpu
+secret scan pre-commit --outputx
+secret scan pre-commit --output=v
+secret scan pre-commit --no-check-for-update
+secret scan pre-commit --no-check-for-updatesx
+secret scan pre-commit --no-check-for-updates=v
+secret scan pre-commit --all-secret
+secret scan pre-commit --all-secretsx
+secret scan pre-commit --all-secrets=v
+secret scan pre-commit --check-for-update
+secret scan pre-commit --check-for-updatesx
+secret scan pre-commit --check-for-updates=v
+secret scan pre-commit --source-uuid
+secret scan pre-commit --instance
+secret scan pre-commit --banlist-detector
+secret scan pre-commit -bval
+secret scan pre-commit --exclude
+secret scan pre-commit --output
+secret scan pre-commit -oval
+secret scan pre-commit --format
+secret scan pre-commit --format NOPE
+secret scan pre-commit --format=text stray
+secret scan pre-commit --log-file
+secret scan pre-commit -vZ
+secret scan pre-push
+secret scan pre-push --help
+secret scan pre-push -h
+secret scan pre-push --bogus
+secret scan pre-push -Q
+secret scan pre-push extra1 extra2
+secret scan pre-push --
+secret scan pre-push -- -x
+secret scan pre-push --insecur
+secret scan pre-push --insecurex
+secret scan pre-push --insecure=v
+secret scan pre-push --hel
+secret scan pre-push --helpx
+secret scan pre-push --help=v
+secret scan pre-push --show-secret
+secret scan pre-push --show-secretsx
+secret scan pre-push --show-secrets=v
+secret scan pre-push --all-secret
+secret scan pre-push --all-secretsx
+secret scan pre-push --all-secrets=v
+secret scan pre-push --source-uuid
+secret scan pre-push --instance
+secret scan pre-push --banlist-detector
+secret scan pre-push -bval
+secret scan pre-push --exclude
+secret scan pre-push --output
+secret scan pre-push -oval
+secret scan pre-push --format
+secret scan pre-push --format NOPE
+secret scan pre-push --format=text stray
+secret scan pre-push --log-file
+secret scan pre-push -vZ
+secret scan pre-receive
+secret scan pre-receive --help
+secret scan pre-receive -h
+secret scan pre-receive --bogus
+secret scan pre-receive -Q
+secret scan pre-receive extra1 extra2
+secret scan pre-receive --
+secret scan pre-receive -- -x
+secret scan pre-receive --instanc
+secret scan pre-receive --instancex
+secret scan pre-receive --instance=v
+secret scan pre-receive --all-secret
+secret scan pre-receive --all-secretsx
+secret scan pre-receive --all-secrets=v
+secret scan pre-receive --hel
+secret scan pre-receive --helpx
+secret scan pre-receive --help=v
+secret scan pre-receive --show-secret
+secret scan pre-receive --show-secretsx
+secret scan pre-receive --show-secrets=v
+secret scan pre-receive --source-uuid
+secret scan pre-receive --instance
+secret scan pre-receive --banlist-detector
+secret scan pre-receive -bval
+secret scan pre-receive --exclude
+secret scan pre-receive --output
+secret scan pre-receive -oval
+secret scan pre-receive --format
+secret scan pre-receive --format NOPE
+secret scan pre-receive --format=text stray
+secret scan pre-receive --log-file
+secret scan pre-receive -vZ
+secret scan pypi
+secret scan pypi --help
+secret scan pypi -h
+secret scan pypi --bogus
+secret scan pypi -Q
+secret scan pypi extra1 extra2
+secret scan pypi --
+secret scan pypi -- -x
+secret scan pypi --exit-zer
+secret scan pypi --exit-zerox
+secret scan pypi --exit-zero=v
+secret scan pypi --insecur
+secret scan pypi --insecurex
+secret scan pypi --insecure=v
+secret scan pypi --banlist-detecto
+secret scan pypi --banlist-detectorx
+secret scan pypi --banlist-detector=v
+secret scan pypi --allow-self-signe
+secret scan pypi --allow-self-signedx
+secret scan pypi --allow-self-signed=v
+secret scan pypi --source-uuid
+secret scan pypi --instance
+secret scan pypi --banlist-detector
+secret scan pypi -bval
+secret scan pypi --exclude
+secret scan pypi --output
+secret scan pypi -oval
+secret scan pypi --format
+secret scan pypi --format NOPE
+secret scan pypi --format=text stray
+secret scan pypi --log-file
+secret scan pypi -vZ
+secret scan repo
+secret scan repo --help
+secret scan repo -h
+secret scan repo --bogus
+secret scan repo -Q
+secret scan repo extra1 extra2
+secret scan repo --
+secret scan repo -- -x
+secret scan repo --source-uui
+secret scan repo --source-uuidx
+secret scan repo --source-uuid=v
+secret scan repo --ignore-known-secret
+secret scan repo --ignore-known-secretsx
+secret scan repo --ignore-known-secrets=v
+secret scan repo --allow-self-signe
+secret scan repo --allow-self-signedx
+secret scan repo --allow-self-signed=v
+secret scan repo --forma
+secret scan repo --formatx
+secret scan repo --format=v
+secret scan repo --source-uuid
+secret scan repo --instance
+secret scan repo --banlist-detector
+secret scan repo -bval
+secret scan repo --exclude
+secret scan repo --output
+secret scan repo -oval
+secret scan repo --format
+secret scan repo --format NOPE
+secret scan repo --format=text stray
+secret scan repo --log-file
+secret scan repo -vZ
+--version
+--version -c nope.yaml
+-c nope.yaml --version
+-c . quota
+-c help.json quota extra
+-v auth
+--debug secret scan
+auth -v login --method web extra

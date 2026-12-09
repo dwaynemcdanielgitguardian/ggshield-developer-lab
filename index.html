@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>GitGuardian Developer Lab</title>
+<meta name="description" content="A browser sandbox for developers learning GitGuardian: a simulated laptop terminal, a coding assistant behind ggshield's AI hook, the incident dashboard and CI files. No install, no real keys.">
+<style>
+:root{--bg:#0d1117;--panel:#161b22;--line:#30363d;--text:#e6edf3;--muted:#9da7b3;--accent:#7aa2ff;--ok:#56d364;--bad:#ff7b72;--yel:#f2cc60;--mono:ui-monospace,"Cascadia Mono",Consolas,Menlo,"Courier New",monospace;--sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color-scheme:dark}
+*{box-sizing:border-box}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1.0625rem/1.6 var(--sans)}
+a{color:var(--accent)}a:hover{color:#a8c1ff}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:66rem;margin:0 auto;padding-inline:max(18px,env(safe-area-inset-left,0px))}
+.skip{position:absolute;left:-999px;top:0;background:#fff;color:#000;padding:.5rem 1rem;z-index:20}.skip:focus{left:16px;top:8px}
+header{border-bottom:1px solid var(--line);background:var(--panel)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:.7rem;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:.5rem;font-weight:700}
+header nav{display:flex;gap:1.2rem;flex-wrap:wrap;font-size:.95rem}header nav a{color:var(--muted);text-decoration:none}header nav a:hover{color:var(--text)}
+.hero{padding-block:3.5rem 2.5rem}.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:2.5rem;align-items:center}
+.kicker{color:var(--muted);font:600 .85rem/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;margin:0 0 .9rem}
+h1{font:700 clamp(2.1rem,5vw,3.2rem)/1.1 var(--sans);margin:0 0 1rem}
+.lede{font-size:1.15rem;color:#c9d1d9;margin:0 0 1.6rem;max-width:34rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;font:600 1rem/1 var(--sans);text-decoration:none;padding:.8rem 1.2rem;border-radius:6px;border:1px solid var(--line);background:#21262d;color:var(--text);min-height:44px}
+.btn:hover{background:#30363d;color:var(--text)}
+.btn.primary{background:#2f5bd8;border-color:#2f5bd8;color:#fff;font-size:1.1rem;padding:.95rem 1.5rem}.btn.primary:hover{background:#3d6af0}
+.fine{color:var(--muted);font-size:.95rem;margin:1rem 0 0}
+.term{margin:0;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#010409}
+.term .bar{background:var(--panel);border-bottom:1px solid var(--line);padding:.45rem .8rem;font:.85rem/1 var(--mono);color:var(--muted)}
+.term pre{margin:0;padding:1rem 1.1rem;font:.9rem/1.5 var(--mono);color:#e6edf3;overflow-x:auto;white-space:pre-wrap}
+.term .p{color:#79c0ff}.term .r{color:var(--bad)}.term .y{color:var(--yel)}.term .d{color:#8b949e}.term .l{color:#d2a8ff}
+.term figcaption{font-family:var(--sans);border-top:1px solid var(--line);padding:.5rem .8rem;color:var(--muted);font-size:.9rem}
+section.blk{border-top:1px solid var(--line);padding-block:2.5rem}
+h2{font:700 1.5rem/1.2 var(--sans);margin:0 0 1rem}
+section.blk p,section.blk li{max-width:68ch}
+code{font:.92em var(--mono);white-space:nowrap;background:#1f2630;border:1px solid var(--line);border-radius:4px;padding:0 .3rem}
+.mods{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.8rem;list-style:none;padding:0;margin:1rem 0 0}
+.mods li{border:1px solid var(--line);border-radius:8px;background:var(--panel);padding:.9rem 1rem;min-width:0}
+.mods .n{color:var(--accent);font:600 .8rem/1 var(--sans);letter-spacing:.06em;text-transform:uppercase}
+.mods h3{margin:.4rem 0 .4rem;font-size:1.05rem}.mods p{margin:0;font-size:.93rem;color:#c9d1d9}
+.tools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem 2rem;padding:0;list-style:none}
+.tools b{display:block}
+ul.plain{padding-left:1.2rem}ul.plain li{margin:.35rem 0}
+.cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem}
+footer{border-top:1px solid var(--line);padding-block:2rem calc(2rem + env(safe-area-inset-bottom,0px));color:var(--muted);font-size:.93rem}
+footer p{max-width:72ch;margin:0 0 .5rem}
+@media (max-width:960px){.mods{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:760px){.hero .wrap,.tools{grid-template-columns:minmax(0,1fr)}.mods{grid-template-columns:minmax(0,1fr)}header nav{display:none}.btn.primary{width:100%;justify-content:center}}
+</style>
+</head>
+<body>
+<a class="skip" href="#about">Skip to content</a>
+<header><div class="wrap"><span class="brand"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="#7aa2ff" d="M12 2 3 6v6c0 5 3.8 9.4 9 10 5.2-.6 9-5 9-10V6l-9-4Z"/><path fill="#0d1117" d="m10.5 15.5-3-3 1.4-1.4 1.6 1.6 4.6-4.6 1.4 1.4-6 6Z"/></svg>GitGuardian Developer Lab</span>
+  <nav aria-label="Sections"><a href="#about">What it is</a><a href="#flow">The flow</a><a href="#honest">How it stays accurate</a><a href="lab.html">Open the lab</a></nav></div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+  <div>
+    <p class="kicker">Developer onboarding · simulated</p>
+    <h1>Learn GitGuardian without touching your laptop</h1>
+    <p class="lede">A sandbox for developers whose company has rolled out GitGuardian. Work an incident sent to you, tune what ggshield scans, revoke and rotate a leaked token, and set up the hooks that stop the next one. Everything runs in this page.</p>
+    <a class="btn primary" href="lab.html">Open the lab ▶</a>
+    <p class="fine">Free. No install, no sign-in, no network calls. ggshield doesn't run and every key is fake.</p>
+  </div>
+  <figure class="term">
+    <div class="bar">Terminal · dev@lossyinc</div>
+<pre aria-label="Example terminal session from the lab"><span class="p">~/skoupmouz-repayments $</span> git commit -m "add payments config"
+
+<span class="r">&gt;</span> <span class="y">config/payments.py</span>: 1 secret detected
+
+<span class="r">&gt;&gt;</span> Secret detected: <span class="r">Stripe Keys</span>
+   Validity: <span class="r">Valid</span>
+   Known by GitGuardian dashboard: NO
+
+4 | STRIPE_SECRET_KEY = "sk_liv*_***…***cJ"
+                        <span class="r">|______apikey______|</span>
+<span class="d">[exit 1]</span>
+    <figcaption>The pre-commit hook blocks a key before it's committed.</figcaption>
+  </figure>
+</div></section>
+<div class="wrap">
+<section class="blk" id="about" aria-labelledby="about-h">
+  <h2 id="about-h">What it is</h2>
+  <p>A guided lab for the developer side of GitGuardian. Each step gives you context, one task and, the first time a command comes up, exactly what to type. Hints are always free, a step can be reset if you want to try it again, and each module ends with a short review quiz.</p>
+  <ul class="tools">
+    <li><b>Terminal</b>A simulated developer laptop with git and <a href="https://docs.gitguardian.com/ggshield-docs/getting-started">ggshield</a>, plus a few repositories that have something to find.</li>
+    <li><b>Claude Code</b>A scripted coding assistant behind ggshield's AI hook, so you can see what it blocks in prompts, file reads and command output.</li>
+    <li><b>Dashboard</b>The incident pages you'd reach from GitGuardian's email: give feedback, follow the remediation steps, resolve with a note.</li>
+    <li><b>Pipeline</b>The documented GitHub Actions and GitLab CI files, with the lines that decide whether the scan works.</li>
+  </ul>
+</section>
+<section class="blk" id="flow" aria-labelledby="flow-h">
+  <h2 id="flow-h">The flow</h2>
+  <p>The modules follow the order GitGuardian's customer success team uses when it rolls the platform out: get set up, then Monitor, Detect, Remediate and Prevent.</p>
+  <ol class="mods">
+    <li><span class="n">Module 1</span><h3>Set up</h3><p><code>ggshield --version</code>, <code>auth login</code>, <code>api-status</code> and <code>quota</code>.</p></li>
+    <li><span class="n">Module 2</span><h3>Monitor</h3><p>Open the incident sent to you, then find it yourself with <code>secret scan repo</code> and <code>secret scan path</code>.</p></li>
+    <li><span class="n">Module 3</span><h3>Detect</h3><p>Exclusions, <code>--json</code>, <code>secret ignore --last-found</code>, and telling the dashboard a value is a test credential.</p></li>
+    <li><span class="n">Module 4</span><h3>Remediate</h3><p>Confirm it's real, revoke at the provider, rotate into the CI secret store, resolve with a note, and know which incidents come first.</p></li>
+    <li><span class="n">Module 5</span><h3>Prevent</h3><p>Pre-commit and pre-push hooks, a server-side check, AI hooks with <code>machine setup</code>, and CI scanning that starts non-blocking.</p></li>
+  </ol>
+</section>
+<section class="blk" id="honest" aria-labelledby="honest-h">
+  <h2 id="honest-h">How it stays accurate</h2>
+  <ul class="plain">
+    <li><b>The command line behaves like ggshield 1.57.0.</b> Commands, options, <code>-h</code> help pages and error messages are built from <a href="https://github.com/GitGuardian/ggshield">ggshield's own source</a>.</li>
+    <li><b>Outputs follow ggshield's formats:</b> the secret report, the install messages, the AI hook's block messages. Where the lab fills a gap, the line starts with <code>[lab]</code>.</li>
+    <li><b>The keys are fake,</b> generated in your browser when the page loads. Nothing leaves your device.</li>
+    <li><b>Every step links its docs page,</b> and many link further reading on the <a href="https://blog.gitguardian.com/">GitGuardian blog</a>. Some steps add a short, anonymized note from a real rollout.</li>
+  </ul>
+  <div class="cta"><a class="btn primary" href="lab.html">Open the lab ▶</a></div>
+</section>
+</div>
+</main>
+<footer><div class="wrap">
+  <p>The GitGuardian Developer Lab is one HTML page. It contacts no server. Progress is remembered in your own browser, and a save code carries it to another device. The company, people and repositories in it are made up, and the rollout notes are anonymized.</p>
+</div></footer>
+</body>
+</html>
